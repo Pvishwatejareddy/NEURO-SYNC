@@ -1,0 +1,11 @@
+employee_id,name,role,skills,availability_hours,current_project
+1,Alice,Data Scientist,Machine Learning|Python|Data Analysis,6,Medical AI
+2,Bob,Machine Learning Engineer,Deep Learning|TensorFlow|PyTorch,5,None
+3,Charlie,Backend Developer,Python|FastAPI|Database,8,Workflow System
+4,David,Data Engineer,ETL|Big Data|SQL,7,Data Pipeline
+5,Eva,Research Scientist,NLP|Transformers|LLMs,4,Research Analysis
+6,Frank,Software Engineer,Java|System Design|APIs,6,Enterprise Platform
+7,Grace,AI Engineer,Computer Vision|CNN|Image Processing,5,Vision Project
+8,Hannah,Project Manager,Project Planning|Task Management|Agile,8,Company Dashboard
+9,Ivan,Data Analyst,Statistics|Excel|Visualization,7,Market Analysis
+10,Judy,ML Researcher,Transformers|GANs|Reinforcement Learning,4,AI Research
